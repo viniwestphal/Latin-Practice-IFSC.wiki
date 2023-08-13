@@ -1,6 +1,6 @@
 # **Bem vindo à página da Wiki do Latin Practice do IFSC - Câmpus Itajaí!**
 
-Aqui você pode encontrar os principais tutoriais a respeito de como começar a desenhar seu projeto de circuito digital e simulá-lo por meio do Wokwi, a ferramenta de projeto digital que usaremos durante o acampamento.
+Aqui você pode encontrar os principais tutoriais a respeito de como começar a desenhar seu projeto de circuito digital e simulá-lo por meio do _Wokwi_, a ferramenta de projeto digital que usaremos durante o acampamento.
 
 Você pode acessar as páginas por meio da barra ao lado direito da página, ou clicando diretamente nos links abaixo:
 
