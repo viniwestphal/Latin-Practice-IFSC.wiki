@@ -9,3 +9,12 @@ O modelo de introdução pode ser acessado diretamente por [aqui](https://wokwi.
 
 
 [Documentação do Wowki](https://docs.wokwi.com/pt-BR/).
+
+# Portas lógicas
+
+[Exemplo de portas lógicas](https://wokwi.com/projects/346663628544410195) no _Wokwi_.
+
+# Exemplo lúdico: Férias
+
+[Simulação](https://wokwi.com/projects/346662951270220372) no _Wokwi_.
+
