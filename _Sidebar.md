@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]()
+* [Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)
 
 **Aprendendo Wokwi**
 
