@@ -4,6 +4,8 @@
 
 O intuito desta seção será explicar como você pode começar a montar seu projeto de **circuitos digitais** no _Wokwi_, de maneira simples. 
 
+Ao clicar na imagem a seguir, um vídeo será aberto para explicar o funcionamento do espaço de simulação em detalhes. (Vídeo a ser adicionado).
+ [![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/portas_logicas.PNG)]()
 
 O modelo de introdução pode ser acessado diretamente por [aqui](https://wokwi.com/projects/354858054593504257).
 
@@ -12,9 +14,34 @@ O modelo de introdução pode ser acessado diretamente por [aqui](https://wokwi.
 
 # Portas lógicas
 
-[Exemplo de portas lógicas](https://wokwi.com/projects/346663628544410195) no _Wokwi_.
+Caso ainda esteja se sentindo inseguro(a) sobre portas lógicas digitais e como elas funcionam, você pode usar a mesma interface Wokwi para explorar diferentes portas no seu próprio ritmo. 
+
+Um exercício recomendado é elaborar a tabela verdade para cada porta com a qual você não está familiarizado(a).
+
+
+
+
+Ao clicar na imagem, será aberto um exemplo no _Wowki_ para ajudar a entender a porta NAND. Ao alternar as entradas 1 e 2, você pode descobrir qual combinação é necessária para acender o LED vermelho.
+
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/porta_nand.PNG)](https://wokwi.com/projects/346663628544410195)
+
+A tabela verdade será:
+| Entrada 1 | Entrada 2 | Saída |
+| --------- | --------- | ----- | 
+|     0     |     0     |   1   |
+|     0     |     1     |   1   |
+|     1     |     0     |   1   |
+|     1     |     1     |   0   |
+
 
 # Exemplo lúdico: Férias
 
+Seu amigo tem trabalhado duro para planejar umas férias. (In)felizmente, eles adoram lógica digital, então, em vez de imprimir um itinerário, eles desenharam o seguinte circuito digital para você.
+
+Duas opções de férias são possíveis: você consegue usar as chaves para descobrir para onde irá, o que comerá e qual lembrança trará de volta?
+
 [Simulação](https://wokwi.com/projects/346662951270220372) no _Wokwi_.
+
+
+
 
