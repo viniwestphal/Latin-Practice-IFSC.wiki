@@ -240,7 +240,9 @@ Aqui está um trecho do monitor serial do Wokwi mostrando os resultados da execu
 
 ### Referências
 Instalação do [wokwi-lookup-table-generator](https://github.com/maehw/wokwi-lookup-table-generator#installation-and-dependencies).
+
 [Detalhes](https://github.com/maehw/wokwi-lookup-table-generator#how-does-this-work-internally): Como funciona o wokwi-lookup-table-generator internamente?
+
 [Problemas](https://github.com/maehw/wokwi-lookup-table-generator/issues): Como melhorar a ferramenta e seu uso.
 
 </details>
