@@ -40,7 +40,19 @@ Seu amigo tem trabalhado duro para planejar umas férias. (In)felizmente, eles a
 
 Duas opções de férias são possíveis: você consegue usar as chaves para descobrir para onde irá, o que comerá e qual lembrança trará de volta?
 
+
 [Simulação](https://wokwi.com/projects/346662951270220372) no _Wokwi_.
+
+| Nº do Switch  | Opções      |
+|---------------|-------------|
+| 1             | Praia       |
+| 2             | Montanhas   |
+| 3             | Ski         |
+| 4             | Natação     |
+| 5             | Sorvete     |
+| 6             | Fondue      |
+| 7             | Tacos       |
+| 8             | Queimadura  |
 
 
 
