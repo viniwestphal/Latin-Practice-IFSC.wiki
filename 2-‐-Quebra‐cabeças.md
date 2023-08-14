@@ -1,5 +1,5 @@
 # Início
-Esta seção tratará de alguns quebra-cabeças que irão pôr em prática o conteúdo que foi revisado na primeira aula. 
+Esta seção tratará de alguns quebra-cabeças que irão pôr em prática o conteúdo que foi revisado nas aulas. 
 
 # Somador Completo
 Neste quebra-cabeça, você aprenderá como realizar operações aritméticas básicas usando um circuito lógico chamado somador completo (full adder).
