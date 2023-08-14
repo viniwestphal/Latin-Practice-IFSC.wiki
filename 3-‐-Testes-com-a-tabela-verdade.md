@@ -2,7 +2,9 @@
 Aqui você aprenderá como usar uma tabela simples para testar seu design quando alterações são feitas e antes da produção.
 
 ## Teste de Tabela Verdade
-O sistema automaticamente testará qualquer design Wokwi que tenha um arquivo truthtable.md presente. Para criá-lo, use o menu suspenso ao lado das abas de arquivos à esquerda para adicionar um  "+ New file..." (Novo arquivo) e nomeie-o como truthtable.md.
+<details>
+<summary> Clique para expandir </summary>
+O sistema automaticamente testará qualquer design _Wokwi_ que tenha um arquivo truthtable.md presente. Para criá-lo, use o menu suspenso ao lado das abas de arquivos à esquerda para adicionar um  "+ New file..." (Novo arquivo) e nomeie-o como truthtable.md.
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/new_file_wokwi.png)
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/truthtable.md.PNG)
@@ -89,7 +91,7 @@ O cabeçalho é ignorado, assim como os espaços em branco, portanto você pode 
 
 </details>
 
-## Projetos Síncronos
+### Projetos Síncronos
 Os detalhes acima são suficientes para testar designs tanto combinatórios quanto síncronos.
 
 Digamos que você tenha um circuito como o cadeado, onde você deseja definir uma combinação e sincronizá-la para ver o resultado.
@@ -148,8 +150,99 @@ Com os bits de clock, o teste completo atualmente parece assim
 ```
 
 Resumindo: adicione um arquivo truthtable.md ao seu design e aproveite os testes automatizados com facilidade!
+</details>
 
 # Gerando projetos do _Wokwi_ por tabela verdade
-A ser adicionado...
+<details>
+<summary> Clique para expandir </summary>
+
+Neste guia, você aprenderá como usar uma ferramenta Python para converter uma tabela de pesquisa em um design _Wokwi_. Isso pode ajudar a economizar tempo na implementação de lógica digital complexa.
+
+### Utilizando WOKWI-LOOKUP-TABLE-GENERATOR para criação de projetos
+
+Existe uma ferramenta baseada em Python chamada "[WOKWI-LOOKUP-TABLE-GENERATOR](https://github.com/maehw/wokwi-lookup-table-generator)", que pode ser usada para gerar um esquema Wokwi a partir de tabelas de verdade. O gerador implementa essas tabelas de verdade na forma normal conjuntiva, o que significa usar apenas portas E (AND) e OU (OR).
+
+Siga as [instruções de instalação](https://github.com/maehw/wokwi-lookup-table-generator#installation-and-dependencies) para instalá-lo (a ser traduzido em breve).
+
+### Como funciona?
+Como primeiro passo, as tabelas de verdade são reescritas como equações de funções da álgebra booleana (usando os chamados mintermos, ou "soma de produtos") para cada sinal de saída.
+
+A conversão da tabela de verdade para a álgebra booleana é feita com uma implementação Python do algoritmo Quine McCluskey. 
+
+**Nota do Tiny Tapeout: "Por favor, note que essas otimizações realmente não são necessárias, já que a cadeia de ferramentas ASIC se encarregará da otimização (e conhecerá o tipo de células de hardware disponíveis no hardware de destino), mas isso ajuda a entender como os projetos digitais são implementados".**
+
+No próximo passo, essas funções da álgebra booleana são dispostas como um esquema _Wokwi_, colocando todas as portas AND e OR necessárias e conectando-as entre si.
+
+Para executar a ferramenta, a tabela de verdade precisa ser convertida para o formato JSON. Os nomes dos sinais de entrada são listados na matriz de entradas (inputs array). Da mesma forma, uma única coluna da tabela de verdade descreve se um sinal de saída é um 1 ou um 0, assim como uma linha no dicionário de saídas JSON:
+(imagem a ser adicionada)
+
+Agora estamos prontos para executar o gerador, especificando o arquivo de entrada da lógica (-f) e o arquivo de saída do esquema _Wokwi_ (-o):
+(imagem a ser adicionada)
+
+Certifique-se também de ativar a flag --tinytapeout (ou -tt) para que as peças padrão do modelo tinytapeout do _Wokwi_ também sejam geradas.
+
+Então, podemos abrir e inspecionar o arquivo de saída com o formato de arquivo diagram.json do _Wokwi_. Ele define as peças (basicamente portas AND e OR) e as conexões entre essas peças:
+(imagem a ser adicionada)
+
+Vamos simular o design!
+
+1. Abra o modelo Wokwi.
+1. Mude a visualização do editor da guia tiny-tapeout-poc-new-internal-pulls.ino para a guia diagram.json.
+1. Selecione todo o conteúdo do arquivo, exclua-o e substitua-o pelo conteúdo do arquivo JSON gerado bcd_7segment_lut.diagram.json.
+1. Observe que o seu navegador pode ficar sem resposta por um momento (vários segundos) enquanto o Wokwi processa o novo conteúdo JSON.
+1. Inicie a simulação.
+1. Alterne as chaves de entrada e verifique se o display de 7 segmentos acende os segmentos esperados.
+
+O projeto de demonstração gerado finalizado pode ser encontrado [aqui](https://wokwi.com/projects/347688030570545747).
+
+### Uso do WOKWI-LOOKUP-TABLE-GENERATOR para verificação automatizada de designs
+
+
+Como a verificação manual pode ser bastante tediosa, especialmente para designs com muitos sinais de entrada, o wokwi-lookup-table-generator oferece uma opção para verificação automatizada: chame a ferramenta novamente, mas substitua a flag --tinytapeout (ou -tt) pela flag --test (ou -t).
+(imagem a ser adicionada)
+
+Adicionar a flag terá os seguintes dois efeitos:
+
+* Novo conteúdo dentro de bcd_7segment_lut.diagram.json.
+* Um novo arquivo sketch.ino é criado.
+
+Ao inspecionarmos bcd_7segment_lut.diagram.json, encontraremos quatro modificações principais (em comparação com o uso da flag --tinytapeout em vez de --test):
+
+As peças padrão do modelo Wokwi foram removidas.
+
+A lista de peças é estendida por um Arduino Mega:
+(imagem a ser adicionada)
+
+Uma seção para incluir um monitor serial é adicionada:
+(imagem a ser adicionada)
+
+E a quarta mudança importante é que as entradas e saídas do design digital gerado são automaticamente conectadas aos pinos de E/S digitais do Arduino Mega.
+
+O arquivo sketch.ino contém código gerado para verificar automaticamente o design digital, aplicando todas as combinações possíveis de entrada e verificando as saídas do design digital em relação às expectativas da tabela verdade.
+
+É assim que a tabela de pesquisa de valores esperados se parece no código sketch.ino para o nosso decodificador BCD para display de 7 segmentos:
+(imagem a ser adicionada)
+
+
+Vamos simular e verificar o design!
+
+1. Abra o modelo Wokwi.
+1. Na visualização do editor tiny-tapeout-poc-new-internal-pulls.ino, selecione todo o conteúdo do arquivo, exclua-o e substitua-o pelo conteúdo do arquivo sketch.ino recém-gerado.
+1. Mude a visualização do editor da guia tiny-tapeout-poc-new-internal-pulls.ino para a guia diagram.json.
+1. Selecione todo o conteúdo do arquivo, exclua-o e substitua-o pelo conteúdo do novo arquivo JSON gerado bcd_7segment_lut.diagram.json.
+1. Inicie a simulação.
+1. Na parte inferior direita da janela de simulação do Wokwi, uma área com dados de saída serial do Arduino Mega deve aparecer e mostrar os resultados da verificação para cada combinação de sinais de entrada e, finalmente, um resultado geral.
+
+O projeto de demonstração gerado finalizado pode ser encontrado [aqui](https://wokwi.com/projects/347688283983053395).
+
+Aqui está um trecho do monitor serial do Wokwi mostrando os resultados da execução da verificação:
+(imagem a ser adicionada)
+
+### Referências
+Instalação do [wokwi-lookup-table-generator](https://github.com/maehw/wokwi-lookup-table-generator#installation-and-dependencies).
+[Detalhes](https://github.com/maehw/wokwi-lookup-table-generator#how-does-this-work-internally): Como funciona o wokwi-lookup-table-generator internamente?
+[Problemas](https://github.com/maehw/wokwi-lookup-table-generator/issues): Como melhorar a ferramenta e seu uso.
+
+</details>
 
 [<<Quebra-cabeças](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as/)    |    [Guia de submissão de Modelo>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o-do-Modelo)
