@@ -6,7 +6,7 @@ Você pode acessar as páginas por meio da barra ao lado direito da página, ou 
 
 * [Guia de Projeto Digital](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital)
 
-* [Desafios](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Desafios)
+* [Quebra-cabeças](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as)
 
 * [Testes com a tabela verdade](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Testes-com-a-tabela-verdade)
 
