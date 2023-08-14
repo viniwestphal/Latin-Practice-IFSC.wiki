@@ -8,11 +8,12 @@ Dentro desse arquivo, você só precisa criar uma tabela markdown com pelo menos
 
 Se o seu design fosse apenas um único inversor, ligado à entrada 0 e saindo na saída 0, então teria
 
+```
 |  input   |  output  |
 |----------|----------|
 | 00000000 | xxxxxxx1 |
 | 00000001 | xxxxxxx0 |
-
+```
 no truthtable.md seria suficiente para validar o design. Cada linha é processada em sequência: os fios de entrada são ajustados aos níveis lógicos de acordo com a primeira coluna (todos baixos na primeira linha acima) e as saídas são verificadas para ver se coincidem com a segunda coluna.
 
 Um 0 é um nível lógico BAIXO, e um 1 é um nível lógico ALTO. Os bits "x" na saída significam que não nos importamos com esses bits. As colunas são representações de todos os 8 bits como MSB: como nos números decimais padrão, por exemplo, 123, os bits à esquerda são potências mais altas, por isso "saída 0" é o último campo na entrada xxxxxxx1.
@@ -33,10 +34,12 @@ Teste de inversor simples (conectado no pino 0 para ambos entrada e saída).
 
 Deverá inverter!  SAÍDA == ~ENTRADA
 
-| ENTRADA sem conexão    |          SAÍDA  |       comentário      |
-|------------------|---------------|---------------------|
-| xxxx   xxx    0  | xxxxxxx   1   |  entra low -> sai high |
-| xxxx   xxx    1  | xxxxxxx   0   |  entra high -> sai low |
+```
+| ENTRADA sem conexão    |      SAÍDA    |       comentário       |
+|------------------------|---------------|------------------------|
+|     xxxx   xxx    0    | xxxxxxx   1   |  entra low -> sai high |
+|     xxxx   xxx    1    | xxxxxxx   0   |  entra high -> sai low |
+```
 
 executaria os mesmos testes exatos que a primeira tabela verdade acima, sendo entretanto, mais claro de se entender.
 
@@ -64,7 +67,7 @@ Isso torna muito mais fácil testar designs com clock. Por exemplo, sem os bits 
 
 Com os bits de clock, o teste completo atualmente parece assim
 
-
+```
 | PRG  xx  COMBO  RST CLK  |    7-segment    |       comment           |
 |--------------------------|-----------------|-------------------------|
 |  0   00   000    1   c   |   -- ----- -    | start with reset        |
@@ -80,6 +83,7 @@ Com os bits de clock, o teste completo atualmente parece assim
 |  0   xx   000    1   c   |   -- ----- -    | reset                   |
 |  x   xx   100    0   c   |   -- 11100 -    | try a bad combo         |
 |  x   xx   001    x   c   |   -- 11111 -    | the new combo           |
+```
 
 E é isso: adicione um arquivo truthtable.md ao seu design e aproveite os testes automatizados com facilidade!
 # Gerando projetos do _Wokwi_ por tabela verdade
