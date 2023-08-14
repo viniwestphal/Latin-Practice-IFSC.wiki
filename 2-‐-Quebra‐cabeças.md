@@ -5,7 +5,7 @@ Esta seção tratará de alguns quebra-cabeças que irão pôr em prática o con
 # Somador Completo
 <details>
 <summary> Clique para expandir </summary>
-Neste quebra-cabeça, você aprenderá como realizar operações aritméticas básicas usando um circuito lógico chamado somador completo (full adder).
+Neste quebra-cabeça, você verá como realizar operações aritméticas básicas usando um circuito lógico chamado somador completo (full adder).
 
 ## Contexto
 
@@ -49,7 +49,7 @@ Embora haja uma porta OR no design, há várias outras portas lógicas também. 
 | 1       | 1       | 1      | 1      | 1      |
 
 ### Quebra-cabeça extra
-Usando este circuito, você consegue construir um somador completo de quatro bits?** Este circuito precisa aceitar dois valores de dois bits, A e B, e um bit de entrada de "carry" (vai-um). Ele deve gerar um valor de dois bits, S, e um bit de saída de "carry" (vai-um).
+Usando este circuito, você consegue construir um somador completo de quatro bits? Este circuito precisará aceitar dois valores de dois bits, A0 e B0, A1 e B1, e um bit de entrada de "carry-in". Ele deve gerar um valor de dois bits, S, e um bit de saída de "carry-out".
 
 Sinta-se à vontade para brincar para tentar entender. Você sempre pode retornar ao [tutorial de portas lógicas](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital#portas-l%C3%B3gicas) se precisar relembrar.
 
@@ -88,7 +88,7 @@ Um flip-flop foi criado a partir de portas lógicas abaixo. No entanto, alguém 
 
 **Nota: Assume-se que Q tenha um estado inicial 0.**
 
-Sinta-se à vontade para brincar e experimentar para tentar entender. Você sempre pode voltar ao tutorial de portas lógicas se precisar de uma revisão.
+Sinta-se à vontade para brincar e experimentar para tentar entender. Você sempre pode voltar ao [tutorial de portas lógicas](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital#portas-l%C3%B3gicas) se precisar de uma revisão.
 
 Você também pode conferir a [solução](https://wokwi.com/projects/346662209986757203).
 </details>
@@ -124,7 +124,7 @@ Dica: Talvez você precise adicionar uma porta.
 | 1       | 0       | 1      |
 | 1       | 1       | 0      |
 
-Sinta-se à vontade para brincar e tentar descobrir. Você sempre pode voltar ao [tutorial de portas lógicas](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital#portas-l%C3%B3gicas) ou ao quebra-cabeça do flip-flop se precisar de um lembrete.
+Sinta-se à vontade para brincar e tentar descobrir. Você sempre pode voltar ao [tutorial de portas lógicas](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital#portas-l%C3%B3gicas) ou ao [quebra-cabeça do flip-flop](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as/_edit#flip-flop) se precisar de um lembrete.
 
 Você também pode conferir a [solução](https://wokwi.com/projects/346662484165263955).
 </details>
