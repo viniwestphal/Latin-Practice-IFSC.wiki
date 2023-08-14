@@ -60,7 +60,7 @@ Duas opções de férias são possíveis: você consegue usar as chaves para des
 | 7             | Tacos       |
 | 8             | Queimadura  |
 
-[<<Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)    |    [Desafios>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Desafios)
+[<<Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)    |    [Quebra-cabeças>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as)
                                       
 
 
