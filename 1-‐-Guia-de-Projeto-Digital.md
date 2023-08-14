@@ -5,7 +5,8 @@
 O intuito desta seção será explicar como você pode começar a montar seu projeto de **circuitos digitais** no _Wokwi_, de maneira simples. 
 
 Ao clicar na imagem a seguir, um vídeo será aberto para explicar o funcionamento do espaço de simulação em detalhes. (Vídeo a ser adicionado).
- [![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/portas_logicas.PNG)]()
+
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/portas_logicas.PNG)]()
 
 O modelo de introdução pode ser acessado diretamente por [aqui](https://wokwi.com/projects/354858054593504257).
 
@@ -19,9 +20,9 @@ Caso ainda esteja se sentindo inseguro(a) sobre portas lógicas digitais e como 
 Um exercício recomendado é elaborar a tabela verdade para cada porta com a qual você não está familiarizado(a).
 
 
-
-
 Ao clicar na imagem, será aberto um exemplo no _Wowki_ para ajudar a entender a porta NAND. Ao alternar as entradas 1 e 2, você pode descobrir qual combinação é necessária para acender o LED vermelho.
+
+**Lembrete: Para começar a simulação, você precisa estar no 'modo de simulação'. Clique no pequeno botão de reprodução no canto superior esquerdo.**
 
 [![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/porta_nand.PNG)](https://wokwi.com/projects/346663628544410195)
 
@@ -36,12 +37,14 @@ A tabela verdade será:
 
 # Exemplo lúdico: Férias
 
-Seu amigo tem trabalhado duro para planejar umas férias. (In)felizmente, eles adoram lógica digital, então, em vez de imprimir um itinerário, eles desenharam o seguinte circuito digital para você.
+Seus amigos têm trabalhado duro para planejar umas férias. (In)felizmente, else adoram lógica digital, então, em vez de imprimir um itinerário, eles desenharam o seguinte circuito digital para você.
 
 Duas opções de férias são possíveis: você consegue usar as chaves para descobrir para onde irá, o que comerá e qual lembrança trará de volta?
 
+**Lembrete: Depois de selecionar o bloco de chaves de entrada, você pode alternar cada uma das entradas com os números do seu teclado.**
 
-[Simulação](https://wokwi.com/projects/346662951270220372) no _Wokwi_.
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/exemplo_ferias.PNG)](https://wokwi.com/projects/346662951270220372)
+
 
 | Nº do Switch  | Opções      |
 |---------------|-------------|
@@ -54,6 +57,8 @@ Duas opções de férias são possíveis: você consegue usar as chaves para des
 | 7             | Tacos       |
 | 8             | Queimadura  |
 
+[<<Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)    |    [Desafios>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Desafios)
+                                      
 
 
 
