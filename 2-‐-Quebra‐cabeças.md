@@ -144,7 +144,7 @@ A lógica digital pode então ser usada para implementar o FSM usando três comp
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/FSM_diagrama.png)
 
-**Quebra-cabeça 1: Versão Fácil**
+## **Quebra-cabeça 1: Versão Fácil**
 Um cofre contendo equipamentos semicondutores preciosos foi trancado usando portas lógicas. Você precisa inserir o código sequencial correto para destrancar o sistema e capturar os materiais!
 
 Este quebra-cabeça implementa a máquina de estados abaixo:
@@ -176,7 +176,7 @@ Confira a solução:
 
 **Nota: A sigla "SW" refere-se a switch, ou chave.**
 
-**Quebra-cabeça 2: Versão Mais difícil**
+## **Quebra-cabeça 2: Versão Mais difícil**
 
 Depois da sua primeira invasão, os guardas aumentaram a segurança. Agora você precisa inserir três códigos corretos consecutivos para ganhar acesso ao cofre!
 
