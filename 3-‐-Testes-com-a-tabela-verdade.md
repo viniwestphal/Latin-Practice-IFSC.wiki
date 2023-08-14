@@ -8,10 +8,10 @@ Dentro desse arquivo, você só precisa criar uma tabela markdown com pelo menos
 
 Se o seu design fosse apenas um único inversor, ligado à entrada 0 e saindo na saída 0, então teria
 
-`|  input   |  output  |`
-`|----------|----------|`
-`| 00000000 | xxxxxxx1 |`
-`| 00000001 | xxxxxxx0 |`
+|  input   |  output  |
+|----------|----------|
+| 00000000 | xxxxxxx1 |
+| 00000001 | xxxxxxx0 |
 
 no truthtable.md seria suficiente para validar o design. Cada linha é processada em sequência: os fios de entrada são ajustados aos níveis lógicos de acordo com a primeira coluna (todos baixos na primeira linha acima) e as saídas são verificadas para ver se coincidem com a segunda coluna.
 
@@ -49,9 +49,9 @@ Digamos que você tenha um circuito como o cadeado, onde você deseja definir um
 
 Você poderia fazer o seguinte:
 
-`|     CombABC  RESET   CLOCK |     7-segmentos    |              |`
-`|----------------------------|--------------------|--------------|`
-`| ---   110     -      c     | --   11111     -   | Comb. válida |`
+|     CombABC  RESET   CLOCK |     7-segmentos    |              |
+|----------------------------|--------------------|--------------|
+| ---   110     -      c     | --   11111     -   | Comb. válida |
 
 E se comporta exatamente da mesma maneira. Qualquer linha com uma entrada que tenha o(s) bit(s) c terá o efeito de
 
@@ -65,21 +65,21 @@ Isso torna muito mais fácil testar designs com clock. Por exemplo, sem os bits 
 Com os bits de clock, o teste completo atualmente parece assim
 
 
-`| PRG  xx  COMBO  RST CLK  |    7-segment    |       comment           |`
-`|--------------------------|-----------------|-------------------------|`
-`|  0   00   000    1   c   |   -- ----- -    | start with reset        |`
-`|  1   xx   110    0   c   |   -- ----- -    | program w/110 combo     |`
-`|  0   xx   000    1   c   |   -- ----- -    | reset                   |`
-`|  x   xx   111    0   c   |   -- 11100 -    | try a bad combo         |`
-`|  x   xx   001    x   c   |   -- 11100 -    | another bad combo       |`
-`|  x   xx   110    x   c   |   -- 11111 -    | the right combo         |`
-`|  x   xx   000    x   c   |   -- 11111 -    | bad but still unlocked  |`
-`|  x   xx   xxx    1   c   |   -- ----- -    | reset                   |`
-`|  x   xx   xxx    0   c   |   -- 11100 -    | now locked again        |`
-`|  1   xx   001    0   c   |   -- ----- -    | program w/001 combo     |`
-`|  0   xx   000    1   c   |   -- ----- -    | reset                   |`
-`|  x   xx   100    0   c   |   -- 11100 -    | try a bad combo         |`
-`|  x   xx   001    x   c   |   -- 11111 -    | the new combo           |`
+| PRG  xx  COMBO  RST CLK  |    7-segment    |       comment           |
+|--------------------------|-----------------|-------------------------|
+|  0   00   000    1   c   |   -- ----- -    | start with reset        |
+|  1   xx   110    0   c   |   -- ----- -    | program w/110 combo     |
+|  0   xx   000    1   c   |   -- ----- -    | reset                   |
+|  x   xx   111    0   c   |   -- 11100 -    | try a bad combo         |
+|  x   xx   001    x   c   |   -- 11100 -    | another bad combo       |
+|  x   xx   110    x   c   |   -- 11111 -    | the right combo         |
+|  x   xx   000    x   c   |   -- 11111 -    | bad but still unlocked  |
+|  x   xx   xxx    1   c   |   -- ----- -    | reset                   |
+|  x   xx   xxx    0   c   |   -- 11100 -    | now locked again        |
+|  1   xx   001    0   c   |   -- ----- -    | program w/001 combo     |
+|  0   xx   000    1   c   |   -- ----- -    | reset                   |
+|  x   xx   100    0   c   |   -- 11100 -    | try a bad combo         |
+|  x   xx   001    x   c   |   -- 11111 -    | the new combo           |
 
 E é isso: adicione um arquivo truthtable.md ao seu design e aproveite os testes automatizados com facilidade!
 # Gerando projetos do _Wokwi_ por tabela verdade
