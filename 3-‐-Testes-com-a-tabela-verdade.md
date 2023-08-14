@@ -35,7 +35,7 @@ Teste de inversor simples (conectado no pino 0 para ambos entrada e saída).
 Deverá inverter!  SAÍDA == ~ENTRADA
 
 ```
-| ENTRADA sem conexão    |      SAÍDA    |       comentário       |
+|    sem-conexão ENTRADA |      SAÍDA    |       comentário       |
 |------------------------|---------------|------------------------|
 |     xxxx   xxx    0    | xxxxxxx   1   |  entra low -> sai high |
 |     xxxx   xxx    1    | xxxxxxx   0   |  entra high -> sai low |
@@ -52,9 +52,11 @@ Digamos que você tenha um circuito como o cadeado, onde você deseja definir um
 
 Você poderia fazer o seguinte:
 
-|     CombABC  RESET   CLOCK |     7-segmentos    |              |
+```
+|     CombABC  RST   CLOCK   |     7-segmentos    |              |
 |----------------------------|--------------------|--------------|
 | ---   110     -      c     | --   11111     -   | Comb. válida |
+```
 
 E se comporta exatamente da mesma maneira. Qualquer linha com uma entrada que tenha o(s) bit(s) c terá o efeito de
 
@@ -68,23 +70,25 @@ Isso torna muito mais fácil testar designs com clock. Por exemplo, sem os bits 
 Com os bits de clock, o teste completo atualmente parece assim
 
 ```
-| PRG  xx  COMBO  RST CLK  |    7-segment    |       comment           |
-|--------------------------|-----------------|-------------------------|
-|  0   00   000    1   c   |   -- ----- -    | start with reset        |
-|  1   xx   110    0   c   |   -- ----- -    | program w/110 combo     |
-|  0   xx   000    1   c   |   -- ----- -    | reset                   |
-|  x   xx   111    0   c   |   -- 11100 -    | try a bad combo         |
-|  x   xx   001    x   c   |   -- 11100 -    | another bad combo       |
-|  x   xx   110    x   c   |   -- 11111 -    | the right combo         |
-|  x   xx   000    x   c   |   -- 11111 -    | bad but still unlocked  |
-|  x   xx   xxx    1   c   |   -- ----- -    | reset                   |
-|  x   xx   xxx    0   c   |   -- 11100 -    | now locked again        |
-|  1   xx   001    0   c   |   -- ----- -    | program w/001 combo     |
-|  0   xx   000    1   c   |   -- ----- -    | reset                   |
-|  x   xx   100    0   c   |   -- 11100 -    | try a bad combo         |
-|  x   xx   001    x   c   |   -- 11111 -    | the new combo           |
+| PRG  xx  COMB.  RST CLK  |    7-segmentos  |           comentário       |
+|--------------------------|-----------------|----------------------------|
+|  0   00   000    1   c   |   -- ----- -    | começa com reset           |
+|  1   xx   110    0   c   |   -- ----- -    | programa com a comb./110   |
+|  0   xx   000    1   c   |   -- ----- -    | reset                      |
+|  x   xx   111    0   c   |   -- 11100 -    | tenta uma combinação ru    |
+|  x   xx   001    x   c   |   -- 11100 -    | outra combinação ruim      |
+|  x   xx   110    x   c   |   -- 11111 -    | a combinação certa         |
+|  x   xx   000    x   c   |   -- 11111 -    | ruim mas ainda destrancado |
+|  x   xx   xxx    1   c   |   -- ----- -    | reset                      |
+|  x   xx   xxx    0   c   |   -- 11100 -    | agora trancado novamente   |
+|  1   xx   001    0   c   |   -- ----- -    | programa com a comb./001   |
+|  0   xx   000    1   c   |   -- ----- -    | reset                      |
+|  x   xx   100    0   c   |   -- 11100 -    | tenta uma combinação ruim  |
+|  x   xx   001    x   c   |   -- 11111 -    | a nova combinação          |
 ```
 
 E é isso: adicione um arquivo truthtable.md ao seu design e aproveite os testes automatizados com facilidade!
 # Gerando projetos do _Wokwi_ por tabela verdade
 A ser adicionado...
+
+[<<Quebra-cabeças](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as/)    |    [Guia de submissão de Modelo>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o-do-Modelo)
