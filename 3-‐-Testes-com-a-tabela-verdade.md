@@ -118,7 +118,7 @@ Assim, por conveniência e clareza, há uma opção adicional para os bits: "c" 
 | ---   110     -      c     | --   11111     -   | Comb. válida |
 ```
 
-Além disso, o teste secomporta exatamente da mesma maneira. Qualquer linha com uma entrada que tenha o(s) bit(s) "c" terá o efeito de
+E o teste se comporta exatamente da mesma maneira. Qualquer linha com uma entrada que tenha o(s) bit(s) "c" terá o efeito de:
 
 * ajustar quaisquer entradas que tenham mudado, exceto os bits "c";
 * inverter todos os bits "c";
