@@ -63,6 +63,13 @@ Para sincronização, os flip-flops permitem que um circuito controle precisamen
 Da mesma forma, uma vez que o sinal de habilitação seja ativado, um flip-flop pode armazenar informações, o que significa que, mesmo que a entrada mude, a saída manterá seu valor até que o sinal de habilitação seja ativado novamente. Com a capacidade de armazenar informações, torna-se mais fácil desenvolver circuitos modulares e programáveis para medir, calcular e transmitir informações. Portanto, um flip-flop é um componente fundamental no design digital, e é importante entendê-lo, por exemplo, se você quiser aprender uma linguagem de descrição de hardware (HDL).
 
 
+
+**Quebra-Cabeça**
+
+Um flip-flop foi criado a partir de portas lógicas abaixo. No entanto, alguém alterou todas as portas para portas OR, e agora as saídas estão incorretas! Usando seu conhecimento de portas lógicas e tabelas verdade, você pode descobrir qual porta usar para corrigir o flip-flop?
+
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/flip_flop.PNG)](https://wokwi.com/projects/346660796151890516)
+
 | D       | E       | Q      | !Q     |
 |---------|---------|--------|--------|
 | 0       | 0       | 0      | 1      |
@@ -70,9 +77,11 @@ Da mesma forma, uma vez que o sinal de habilitação seja ativado, um flip-flop 
 | 1       | 0       | 0      | 1      |
 | 1       | 1       | 1      | 0      |
 
-**Quebra-Cabeça**
+Nota: Assume-se que Q tenha um estado inicial 0.
 
-Um flip-flop foi criado a partir de portas lógicas abaixo. No entanto, alguém alterou todas as portas para portas OR, e agora as saídas estão incorretas! Usando seu conhecimento de portas lógicas e tabelas verdade, você pode descobrir qual porta usar para corrigir o flip-flop?
+Sinta-se à vontade para brincar e experimentar para tentar entender. Você sempre pode voltar ao tutorial de portas lógicas se precisar de uma revisão.
+
+Você também pode conferir a [solução](https://wokwi.com/projects/346662209986757203).
 
 # Detector de borda
 
@@ -136,13 +145,16 @@ A lógica digital pode então ser usada para implementar o FSM usando três comp
 Um cofre contendo equipamentos semicondutores preciosos foi trancado usando portas lógicas. Você precisa inserir o código sequencial correto para destrancar o sistema e capturar os materiais!
 
 Este quebra-cabeça implementa a máquina de estados abaixo:
-![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/FSM_padlock.png)
-Nota: Uma exclamação "!" é comumente usada para representar negação, ou seja, "not". Portanto, !Reset significa que Reset = 0.
 
-Controles
+![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/FSM_padlock.png)
+
+**Nota: Uma exclamação "!" é comumente usada para representar negação, ou seja, "not". Portanto, !Reset significa que Reset = 0.**
+
+Controles:
 O botão de pressão é usado para inserir o código.
 O interruptor 2 é usado para redefinir o cofre.
 Os interruptores 3 a 5 são usados para definir o código.
+
 
 Para começar:
 Inicie a simulação, ligue o Interruptor 2 e pressione o botão de pressão. O LED vermelho rotulado como "Trancado" deve acender, e o display de sete segmentos deve mostrar "L" (para trancado).
@@ -151,13 +163,25 @@ Em seguida, desligue o Interruptor 2 e comece a testar códigos de sua escolha. 
 
 Se você inserir um código correto, verá que o LED ciano rotulado como "Destrancado!" se acende. Parabéns! O display de sete segmentos também deve mostrar "U" (para destrancado).
 
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/padlock_1.PNG)](https://wokwi.com/projects/346662028519146068)
+
+
+Confira a solução:
+| SW3     | SW4    | SW5    |
+|---------|--------|--------|
+| 0       | 1      | 1      |
+
+**Nota: A sigla "SW" refere-se a switch, ou chave.**
+
 **Quebra-cabeça 2: Versão Mais difícil**
+
 Depois da sua primeira invasão, os guardas aumentaram a segurança. Agora você precisa inserir três códigos corretos consecutivos para ganhar acesso ao cofre!
 
 Este quebra-cabeça agora implementa a máquina de estados abaixo:
 
+![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/FSM_padlock_2.png)
 
-Controles
+Controles:
 O botão de pressão é usado para inserir o código.
 O interruptor 2 é usado para habilitar o cadeado. Para redefinir a qualquer momento, alterne o interruptor 2 para 0 e depois para 1.
 Os interruptores 3 a 5 são usados para definir o código.
@@ -173,9 +197,14 @@ Se você tiver sucesso, tente chegar às próximas etapas, acendendo o LED branc
 
 Se você não conseguir inserir o código correto em qualquer estágio, retornará ao LED amarelo.
 
-Acesse o quebra cabeça [aqui](https://wokwi.com/projects/346982355289768532).
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/padlock_2.PNG)](https://wokwi.com/projects/346982355289768532)
 
-
+Sinta-se à vontade para brincar e explorar para tentar entender. Caso não consiga chegar à solução, confira a tabela abaixo:
+| LED     | SW3     | SW4    | SW5    |
+|---------|---------|--------|--------|
+| Amarelo | 1       | 0      | 0      |
+| Magenta | 0       | 1      | 0      |
+| Branco  | 0       | 0      | 1      |
 
 
 [<<Guia de Projeto Digital](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital)    |    [Testes com a tabela verdade>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Testes-com-a-tabela-verdade)
