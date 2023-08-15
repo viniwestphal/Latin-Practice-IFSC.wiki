@@ -3,10 +3,8 @@
 
 O intuito desta seção será explicar como você pode começar a montar seu projeto de **circuitos digitais** no _Wokwi_, de maneira simples. 
 
-Ao clicar na imagem a seguir, um vídeo será aberto para explicar o funcionamento do espaço de simulação em detalhes. (Vídeo a ser adicionado).
-[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/portas_logicas.PNG)]()
-
-O modelo de introdução pode ser acessado diretamente por [aqui](https://wokwi.com/projects/354858054593504257).
+Ao clicar na imagem a seguir, o modelo de introdução no Wokwi será aberto.
+[![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/portas_logicas.PNG)](https://wokwi.com/projects/354858054593504257)
 
 **Lembrete: Para começar a simulação, você precisa estar no 'modo de simulação'. Clique no pequeno botão de reprodução no canto superior esquerdo.**
 
