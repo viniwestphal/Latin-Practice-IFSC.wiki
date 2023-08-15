@@ -58,7 +58,24 @@ Duas opções de férias são possíveis: você consegue usar as chaves para des
 | 7             | Tacos       |
 | 8             | Queimadura  |
 
-Em seguida trataremos de mais alguns quebra-cabeças envolvendo circuitos lógicos.
+Na próxima seção trataremos de mais alguns quebra-cabeças envolvendo circuitos lógicos.
+
+# Adicionado labels 
+Caso você queira adicionar labels ao seu projeto no Wokwi, é necessário inserir o equivalente a uma "peça" de texto no código. Atualmente não é possível simplesmente adicionar texto pela aba "Add a new part". 
+
+Logo para criar uma label de texto, primeiro você deve ir ao arquivo diagram.json e adicionar as seguintes linhas de texto abaixo da seção "parts":
+```
+    {
+      "type": "wokwi-text",
+      "id": "label1",
+      "top": 0,
+      "left": 0,
+      "attrs": { "text": "Exemplo de label" }
+    },
+```
+Se for bem sucedido verá que uma label apareceu na área de trabalho. Agora você pode arrastá-la e posicioná-la onde quiser. Para alterar o texto da label, basta alterar a linha de texto "attrs": { "text": "SEU TEXTO AQUI" } para o texto que desejar.
+
+Para adicionar mais de uma label, você pode simplesmente copiar as linhas de texto novamente, mas deverá mudar o "id" na linha de texto para outra identificação, caso contrário a nova label ficará sobreposta sobre a anterior. 
 
 [<<Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)    |    [Quebra-cabeças>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as)
                                      
