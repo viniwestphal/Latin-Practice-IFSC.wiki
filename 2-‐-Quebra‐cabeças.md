@@ -105,7 +105,7 @@ No mundo dos circuitos digitais, essas mudanças corresponderão a uma borda de 
 Então, como são construídos os circuitos de detecção de borda? Antes de mergulhar no esquema, vamos pensar no problema que estamos tentando resolver:
 
 Precisamos detectar uma mudança em um sinal ao longo do tempo. Então, provavelmente precisamos armazenar informações em um flip-flop, e
-Precisamos comparar os valores do sinal para ver se ele mudou de baixo para alto ou de alto para baixo. Provavelmente precisamos de portas lógicas.
+precisamos comparar os valores do sinal para ver se ele mudou de baixo para alto ou de alto para baixo, o que provavelmente requer portas lógicas.
 
 
 ## Quebra-Cabeça
