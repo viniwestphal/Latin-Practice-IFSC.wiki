@@ -2,16 +2,14 @@
 Aqui você aprenderá como usar uma tabela simples para testar seu projeto quando alterações são feitas e antes da produção, sendo uma etapa importante para testar se seu projeto funciona da maneira esperada.
 
 ## Teste de Tabela Verdade
-<details>
-<summary> Clique para expandir </summary>
 
 O sistema automaticamente testará qualquer projeto no _Wokwi_ que tenha um arquivo truthtable.md presente.  
 
-Esse arquivo será testado no momento de submeter seu projeto para verificar uma condição importante:
+Esse arquivo será testado no momento da submissão do seu projeto para verificar uma condição importante:
 
-Se o funcionamento do seu projeto e a tabela verdade que você especificou coincidem.
+Se **o funcionamento do seu projeto e a tabela verdade que você especificou coincidem**.
 
-Se isso não acontecer é possível que seu projeto não esteja funcionando de maneira esperada, portanto o arquivo truthtable.md garante que ele não possa ser submetido dessa maneira.
+Sem essa verificação, ainda é possível que seu projeto não esteja funcionando de maneira esperada, portanto o arquivo truthtable.md garante que ele não possa ser submetido dessa maneira.
 
 Para criá-lo, use o menu suspenso ao lado das abas de arquivos à esquerda para adicionar um  "+ New file..." (Novo arquivo) e nomeie-o como truthtable.md.
 
@@ -51,6 +49,9 @@ Deverá inverter!  SAÍDA == ~ENTRADA
 |     xxxx   xxx    0    | xxxxxxx   1   |  entra low -> sai high |
 |     xxxx   xxx    1    | xxxxxxx   0   |  entra high -> sai low |
 ```
+
+### Observação:
+**Note que o teste da tabela verdade não é feito diretamente do _Wokwi_. Ele será feito no momento de submissão do projeto através do repositório da TinyTapeout, que será abordado em detalhes na seção seguinte: [Guia de submissão do Modelo](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o-do-Modelo).**
 
 Você pode ver um exemplo menos trivial de uma tabela verdade combinatória no projeto do [somador completo de 4 bits com carry](https://wokwi.com/projects/344249305917293138).
 
@@ -158,8 +159,7 @@ Com os bits de clock, o teste completo atualmente parece assim
 |  x   xx   001    x   c   |   -- 11111 -    | a nova combinação          |
 ```
 
-Resumindo: adicione um arquivo truthtable.md ao seu design e aproveite os testes automatizados com facilidade!
-</details>
+Resumindo: adicione um arquivo truthtable.md ao seu projeto para aproveitar do teste automático com facilidade.
 
 
 
