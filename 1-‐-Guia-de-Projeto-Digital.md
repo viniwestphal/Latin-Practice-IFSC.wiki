@@ -36,8 +36,9 @@ A tabela verdade será:
 
 
 # Exemplo lúdico: Férias
+Neste quebra-cabeça, você precisa descobrir como ajustar as chaves para fazer com que o último LED acenda.
 
-Seus amigos têm trabalhado duro para planejar umas férias. (In)felizmente, else adoram lógica digital, então, em vez de imprimir um itinerário, eles desenharam o seguinte circuito digital para você.
+Seus amigos têm trabalhado duro para planejar umas férias. (In)felizmente, eles adoram lógica digital, então, em vez de imprimir um itinerário, eles desenharam o seguinte circuito digital para você.
 
 Duas opções de férias são possíveis: você consegue usar as chaves para descobrir para onde irá, o que comerá e qual lembrança trará de volta?
 
@@ -57,8 +58,10 @@ Duas opções de férias são possíveis: você consegue usar as chaves para des
 | 7             | Tacos       |
 | 8             | Queimadura  |
 
+Em seguida trataremos de mais alguns quebra-cabeças envolvendo circuitos lógicos.
+
 [<<Home](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki)    |    [Quebra-cabeças>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as)
-                                      
+                                     
 
 
 
