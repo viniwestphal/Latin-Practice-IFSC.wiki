@@ -10,4 +10,6 @@ Você pode acessar as páginas por meio da barra ao lado direito da página, ou 
 
 * [Testes com a tabela verdade](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Testes-com-a-tabela-verdade)
 
+* [Guia de submissão do Modelo](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o-do-Modelo)
+
 O material aqui encontrado foi traduzido de [Tiny Tapeout](https://tinytapeout.com/digital_design/).
