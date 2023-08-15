@@ -4,6 +4,7 @@ Aqui você aprenderá como usar uma tabela simples para testar seu design quando
 ## Teste de Tabela Verdade
 <details>
 <summary> Clique para expandir </summary>
+
 O sistema automaticamente testará qualquer projeto no _Wokwi_ que tenha um arquivo truthtable.md presente. Para criá-lo, use o menu suspenso ao lado das abas de arquivos à esquerda para adicionar um  "+ New file..." (Novo arquivo) e nomeie-o como truthtable.md.
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/new_file_wokwi.png)
