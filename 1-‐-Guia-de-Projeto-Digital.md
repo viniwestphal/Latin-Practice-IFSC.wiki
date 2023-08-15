@@ -58,8 +58,8 @@ Duas opções de férias são possíveis: você consegue usar as chaves para des
 
 Na próxima seção trataremos de mais alguns quebra-cabeças envolvendo circuitos lógicos.
 
-# Adicionado labels 
-Caso você queira adicionar labels ao seu projeto no Wokwi, é necessário inserir o equivalente a uma "peça" de texto no código. Atualmente não é possível simplesmente adicionar texto pela aba "Add a new part". 
+# Adicionando labels 
+Caso você queira adicionar labels ao seu projeto no _Wokwi_, é necessário inserir o equivalente a uma "peça" de texto no código. Atualmente não é possível simplesmente adicionar texto pela aba "Add a new part". 
 
 Logo para criar uma label de texto, primeiro você deve ir ao arquivo diagram.json e adicionar as seguintes linhas de texto abaixo da seção "parts":
 ```
