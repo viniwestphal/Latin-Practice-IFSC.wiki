@@ -163,4 +163,4 @@ Resumindo: adicione um arquivo truthtable.md ao seu projeto para aproveitar do t
 
 
 
-[<<Quebra-cabeças](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as/)    |    [Guia de submissão de Modelo>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o-do-Modelo)
+[<<Guia de submissão](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o)    |    [FAQ>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/6-%E2%80%90-FAQ)
