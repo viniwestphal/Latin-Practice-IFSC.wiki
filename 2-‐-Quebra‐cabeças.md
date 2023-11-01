@@ -231,4 +231,4 @@ Se você não conseguir inserir o código correto em qualquer estágio, retornar
 </details>
 </details>
 
-[<<Guia de Projeto Digital](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Guia-de-Projeto-Digital)    |    [Testes com a tabela verdade>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Testes-com-a-tabela-verdade)
+[<<Introdução à ferramenta Wokwi](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/1-%E2%80%90-Introdu%C3%A7%C3%A3o-%C3%A0-ferramenta-Wokwi)    |    [Guia de projeto digital>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Guia-de-projeto-digital)
