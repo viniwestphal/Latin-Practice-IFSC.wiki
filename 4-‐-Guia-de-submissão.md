@@ -47,3 +47,4 @@ Uma série de workflows serão iniciados. Você pode checar o status deles na ab
 
 Note que é possível que ocorra falha na geração desses arquivos, onde geralmente editando o arquivo "info.yaml" novamente é suficiente para resolvê-la. Caso seu projeto tenha um arquivo "truthtable.md" é necessário melhor investigação.
 
+[<<Guia de projeto digital](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Guia-de-projeto-digital)    |    [Testes com tabela verdade>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/5-%E2%80%90-Testes-com-a-tabela-verdade)
