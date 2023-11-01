@@ -31,4 +31,4 @@ Verifique o [guia de submissão](https://github.com/viniwestphal/Latin-Practice-
 ## Documentação
 Documente o projeto, incluindo o diagrama de blocos e manuais de usuário. Isso pode ser feito de maneira simples preenchendo as informações básicas necessárias para o datasheet do Tiny Tapeout nos arquivos "info.yaml" e "read.me". 
 
-
+[<<Quebra-cabeças](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/2-%E2%80%90-Quebra%E2%80%90cabe%C3%A7as)    |    [Guia de submissão>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o)
