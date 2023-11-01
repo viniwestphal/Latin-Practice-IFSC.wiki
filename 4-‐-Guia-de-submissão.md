@@ -1,6 +1,8 @@
 Comece acessando o repositório de [modelo de submissão](https://github.com/TinyTapeout/tt04-submission-template) no github.
 
 # Primeira configuração
+<details>
+<summary> Clique para expandir </summary>
 Crie um "fork" do repositório, que  se trata de uma cópia do modelo de submissão dentro da sua página do github:
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_fork.png)
 
@@ -32,9 +34,26 @@ Agora você pode editar o arquivo "info.yaml" de acordo com seu projeto no _Wokw
 
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_info.png)
+</details>
+
+# Editando o arquivo "info.yaml"
+<details>
+<summary> Clique para expandir </summary>
+## ID do projeto
+Utilizando o _Wokwi_ como ferramenta de projeto é necessário informar na linha "wokwi_id" o id contido no final da url do seu projeto no _Wokwi_. Por exemplo na url "https://wokwi.com/projects/375246321309880321" o id é simplesmente "375246321309880321". 
+
+## Aba de documentação
+No campo "documentation" existem diversos subcampos a serem preenchidos para devida documentação do projeto. Preencher estes subcampos permite um melhor entendimento do seu projeto para outros integrantes do Tiny Tapeout que porventura possam testar seu projeto.
+
+</details>
+
+
+
 
 
 # Gerando os arquivos de submissão
+<details>
+<summary> Clique para expandir </summary>
 Ao finalizar suas alterações no arquivo "info.yaml", clique em "Commit changes...".
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_commit.PNG)
@@ -46,5 +65,7 @@ Uma série de workflows serão iniciados. Você pode checar o status deles na ab
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_workflows.PNG)
 
 Note que é possível que ocorra falha na geração desses arquivos, onde geralmente editando o arquivo "info.yaml" novamente é suficiente para resolvê-la. Caso seu projeto tenha um arquivo "truthtable.md" é necessário melhor investigação.
+
+</details>
 
 [<<Guia de projeto digital](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/3-%E2%80%90-Guia-de-projeto-digital)    |    [Testes com tabela verdade>>](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/5-%E2%80%90-Testes-com-a-tabela-verdade)
