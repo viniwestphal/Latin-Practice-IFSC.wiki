@@ -26,6 +26,8 @@ Essa etapa é de fundamental importância para garantir que a submissão do proj
 
 Algo que acabou fugindo do controle durante o projeto do cadeado, foi que não se esperava que a etapa de submissão pudesse causar problemas, o que acabou comprometendo o projeto como um todo. A ideia inicial do projeto envolvia mais funcionalidades, mas no momento da geração dos arquivos de submissão ocorreram problemas que não apresentaram uma solução aparente, e devido ao curto prazo de entrega foi necessário reduzir a um projeto mais básico. Dessa forma, recomenda-se que sempre que um novo bloco funcional for implementado, sejam feitos os testes para ver se é possível submeter o projeto até então. Assim, é possível identificar os erros de maneira mais direta e trabalhar de uma maneira que minimize o gasto de tempo tentando encontrar soluções.
 
+Verifique o [guia de submissão](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/4-%E2%80%90-Guia-de-submiss%C3%A3o) para entender como submeter seu projeto e se familiarizar com as etapas.
+
 ## Documentação
 Documente o projeto, incluindo o diagrama de blocos e manuais de usuário. Isso pode ser feito de maneira simples preenchendo as informações básicas necessárias para o datasheet do Tiny Tapeout nos arquivos "info.yaml" e "read.me". 
 
