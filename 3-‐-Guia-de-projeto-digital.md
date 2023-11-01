@@ -1,7 +1,7 @@
 # Início
 O intuito desta seção será um guia para poder iniciar seu projeto, tendo uma ideia das etapas envolvidas no processo e usando como exemplo um dos nosso projetos submetidos no TT04: o [cadeado de 6 bits do IFSC](https://github.com/viniwestphal/tt04-submission-IFSC-Locker).
 
-## Definição do problema/ especificação de requisitos
+## Definição do problema / especificação de requisitos
 Comece identificando o problema que o projeto digital deve resolver. Liste os requisitos de entrada e saída, taxas de clock, etc.
 A ideia inicial do cadeado de 6 bits era simplesmente criar um cadeado que guardasse uma combinação e só fosse aberto por ela. Para isso seria necessário um valor qualquer de bits na entrada, e na saída só seria necessário que houvesse um valor alto na saída quando a combinação a ser testada fosse igual ao valor da combinação padrão.
 
