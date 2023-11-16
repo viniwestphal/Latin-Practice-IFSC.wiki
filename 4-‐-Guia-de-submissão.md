@@ -56,6 +56,8 @@ how_to_test
 language
 ```
 
+Inclua também as informações sobre as entradas/ saídas e portas E/S bidirecionais. Nos últimos campos opcionais, é possível adicionar tags, frequência de clock a ser utilizada para o projeto, e também imagens que você possa ter criado.
+
 </details>
 
 
