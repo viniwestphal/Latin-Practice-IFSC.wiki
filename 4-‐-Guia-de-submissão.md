@@ -39,11 +39,22 @@ Agora você pode editar o arquivo "info.yaml" de acordo com seu projeto no _Wokw
 # Editando o arquivo "info.yaml"
 <details>
 <summary> Clique para expandir </summary>
+
 ## ID do projeto
 Utilizando o _Wokwi_ como ferramenta de projeto é necessário informar na linha "wokwi_id" o id contido no final da url do seu projeto no _Wokwi_. Por exemplo na url "https://wokwi.com/projects/375246321309880321" o id é simplesmente "375246321309880321". 
 
 ## Aba de documentação
 No campo "documentation" existem diversos subcampos a serem preenchidos para devida documentação do projeto. Preencher estes subcampos permite um melhor entendimento do seu projeto para outros integrantes do Tiny Tapeout que porventura possam testar seu projeto.
+
+É necessário preencher os seguintes campos para gerar o arquivo de documentação com sucesso:
+```
+author
+title
+description
+how_it_works
+how_to_test
+language
+```
 
 </details>
 
@@ -58,13 +69,17 @@ Ao finalizar suas alterações no arquivo "info.yaml", clique em "Commit changes
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_commit.PNG)
 
-Uma série de workflows serão iniciados. Você pode checar o status deles na aba "Actions". Cada um deles gera um tipo de arquivo sendo eles o teste no _Wokwi_, o arquivo de documentação e o arquivo "gds" que será necessário para submissão. 
-
+Uma série de workflows serão iniciados. Você pode checar o status deles na aba "Actions". 
 
 
 ![](https://github.com/viniwestphal/Latin-Practice-IFSC/blob/main/wiki_images/tt04_workflows.PNG)
 
-Note que é possível que ocorra falha na geração desses arquivos, onde geralmente editando o arquivo "info.yaml" novamente é suficiente para resolvê-la. Caso seu projeto tenha um arquivo "truthtable.md" é necessário melhor investigação.
+Cada um desses workflows gera um tipo de arquivo, sendo eles:
+1. teste no _Wokwi_;
+1. arquivo de documentação;
+1. arquivo "gds" que será necessário para submissão. 
+
+Em caso de falha em algum dos "workflow runs", acesse o [FAQ](https://github.com/viniwestphal/Latin-Practice-IFSC/wiki/6-%E2%80%90-FAQ) para mais informações.
 
 </details>
 
