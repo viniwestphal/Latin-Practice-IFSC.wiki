@@ -1,5 +1,5 @@
 # Teste automático simples utilizando tabelas verdade
-Aqui você aprenderá como usar uma tabela simples para testar seu projeto quando alterações são feitas e antes da produção, sendo uma etapa importante para testar se seu projeto funciona da maneira esperada.
+Esta seção cobre como usar uma tabela simples para testar seu projeto quando alterações são feitas e antes da produção, sendo uma etapa útil para testar se seu projeto funciona da maneira esperada.
 
 ## Teste de Tabela Verdade
 
