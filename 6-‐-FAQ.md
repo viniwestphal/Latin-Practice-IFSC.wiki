@@ -59,5 +59,16 @@ De maneira alternativa, você pode seguir o passo-a-passo:
 
 </details>
 
+<details>
+<summary> Adicionando uma figura ao arquivo de documentação </summary>
+Adicione um arquivo de imagem em formato PNG ao seu repositório de submissão. Altere a linha "picture" no arquivo "info.yaml" de acordo com o nome do arquivo que você adicionou para que ele apareça junto à documentação. 
+
+Exemplo:
+
+```
+picture:      "Nome_da_figura.png" # altere essa linha
+```
+
+</details>
 
 
