@@ -40,6 +40,12 @@ language
 </details>
 
 <details>
+<summary> Houve um erro na ação do arquivo gds </summary>
+Entre em contato com o professor ou tutores para te auxiliar nesse caso.
+
+</details>
+
+<details>
 <summary> Atualizei meu projeto no Wokwi, como faço para rodar uma ação gerar um novo arquivo .gds? </summary>
 
 Você pode salvar novamente seu arquivo info.yaml que ele automaticamente irá rodar todas as ações novamente.
@@ -52,4 +58,6 @@ De maneira alternativa, você pode seguir o passo-a-passo:
 1. Na nova janela, clique na nova aba "Run workflow".
 
 </details>
+
+
 
